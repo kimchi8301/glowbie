@@ -1,0 +1,8 @@
+{
+  "name": "glowbie",
+  "version": "1.0.0",
+  "description": "Self-evolving skill/agent system with reference hub",
+  "author": {
+    "name": "glowbie"
+  }
+}

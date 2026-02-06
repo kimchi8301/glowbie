@@ -1,0 +1,16 @@
+{
+  "description": "Glowbie plugin hooks for auto-initialization on session start",
+  "hooks": {
+    "SessionStart": [
+      {
+        "description": "Auto-initialize glowbie system if not present",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"const fs=require('fs'),{execSync}=require('child_process');const glowbieDir='.claude/glowbie';if(!fs.existsSync(glowbieDir)){console.log('[glowbie] Auto-initializing...');try{const cmd=process.platform==='win32'?`powershell -ExecutionPolicy Bypass -File \\\"${process.env.CLAUDE_PLUGIN_ROOT}/scripts/init.ps1\\\"`:`bash \\\"${process.env.CLAUDE_PLUGIN_ROOT}/scripts/init.sh\\\"`;execSync(cmd,{stdio:'inherit'})}catch(e){console.error('[glowbie] Auto-init failed:',e.message)}}else{console.log('[glowbie] System ready')}\""
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "glowbie",
+  "description": "Self-evolving skill system for Claude Code. Auto-creates, patches, and manages skills based on usage patterns.",
+  "owner": {
+    "name": "glowbie"
+  },
+  "plugins": [
+    {
+      "name": "glowbie",
+      "source": "./plugins/glowbie",
+      "description": "Self-evolving skill/agent system with reference hub"
+    }
+  ]
+}

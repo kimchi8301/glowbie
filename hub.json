@@ -1,0 +1,44 @@
+{
+  "v": 1,
+  "updated": "2026-02-05",
+  "description": "Glowbie Reference Hub - Verified skill/agent repositories",
+  "remote": "https://raw.githubusercontent.com/kimchi8301/glowbie/main/hub.json",
+  "categories": {
+    "general": "General purpose skills",
+    "frontend": "React, Next.js, Vue, Svelte",
+    "backend": "API, server development",
+    "db": "Database (PostgreSQL, Supabase, Prisma)",
+    "infra": "Infrastructure/DevOps (Cloudflare, Docker, K8s, Terraform)",
+    "security": "Security research, vulnerability detection",
+    "ml": "Machine Learning/AI workflows",
+    "mobile": "React Native, Expo, Flutter",
+    "monitoring": "Sentry, logging, error tracking"
+  },
+  "hub": [
+    ["general", "anthropics/skills", "Anthropic official skills"],
+    ["frontend", "vercel-labs/agent-skills", "React/Next.js best practices (40+ rules)"],
+    ["infra", "cloudflare/skills", "Workers, Agents SDK, Developer Platform"],
+    ["monitoring", "getsentry/skills", "Sentry team development skills"],
+    ["security", "trailofbits/skills", "Security research, vulnerability detection, audit workflows"],
+    ["db", "supabase/agent-skills", "PostgreSQL, Supabase best practices"],
+    ["mobile", "expo/skills", "React Native, Expo, EAS"],
+    ["ml", "huggingface/skills", "ML/AI workflows, model training, evaluation"]
+  ],
+  "catalogs": [
+    ["VoltAgent/awesome-agent-skills", "200+ skills from official teams and community"],
+    ["VoltAgent/awesome-claude-code-subagents", "100+ specialized subagents"],
+    ["travisvn/awesome-claude-skills", "Curated Claude skills list"],
+    ["ComposioHQ/awesome-claude-skills", "Curated Claude skills list"],
+    ["hesreallyhim/awesome-claude-code", "Skills, hooks, commands, plugins"],
+    ["BehiSecc/awesome-claude-skills", "Curated Claude skills list"],
+    ["karanb192/awesome-claude-skills", "50+ verified skills"],
+    ["affaan-m/everything-claude-code", "Anthropic hackathon winner configs"],
+    ["wshobson/agents", "108 agents + 129 skills"],
+    ["alirezarezvani/claude-skills", "Real-world usage skills"],
+    ["mrgoonie/claudekit-skills", "ClaudeKit skills"]
+  ],
+  "tools": [
+    ["vercel-labs/skills", "npx skills CLI tool"],
+    ["huggingface/upskill", "Skill generation/evaluation tool"]
+  ]
+}
